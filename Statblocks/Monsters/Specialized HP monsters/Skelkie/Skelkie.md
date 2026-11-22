@@ -31,16 +31,16 @@ _Large undead, Unaligned_
 
 **Summon**
 
-| Type                  | CR  |
-| --------------------- | --- |
-| [[Minotaur Skeleton]] | 2   |
-| [[Ghast]]             | 2   |
-| [[Zombie]]            | 1/4 |
-| [[Ghoul]]             | 1   |
-| [[Snow Maiden]]       | 1   |
-| [[Rime Hunger]]       | 1   |
-| [[Mist Horror]]       | 3   |
-| [[Fext]]              | 6   |
+| Type                  | CR  |     |
+| --------------------- | --- | --- |
+| [[Minotaur Skeleton]] | 2   |     |
+| [[Ghast]]             | 2   | x   |
+| [[Zombie]]            | 1/4 | x   |
+| [[Ghoul]]             | 1   |     |
+| [[Snow Maiden]]       | 1   |     |
+| [[Rime Hunger]]       | 1   |     |
+| [[Mist Horror]]       | 3   | x   |
+| [[Fext]]              | 6   | x   |
 
 ---
 **Ghastly Nibble**
