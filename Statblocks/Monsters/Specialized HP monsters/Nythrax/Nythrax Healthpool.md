@@ -1,13 +1,13 @@
 The Nythrax works a bit different then most DnD monsters, it's health pool is somewhat split between his parts. each having its own resistance.
 
-| Part     | HP   | Taken | Bludgeoning | Piercing | Slashing | Fire  | Lightning | Necrotic | Cold   |
-| -------- | ---- | ----- | ----------- | -------- | -------- | ----- | --------- | -------- | ------ |
-| Frills L | 200  |       | ★★★         | ★★       | ★★       | ★(★★) | /         | ★(★★★)   | ★★     |
-| Frills R | 200  |       | ★★★         | ★★       | ★★       | ★(★★) | /         | ★(★★★)   | ★★     |
-| Tail     | 200  |       | ★           | ★        | ★★★      | ★     | /         | ★★       | ★★★(★) |
-| Head     | 200  |       | ★★★         | ★        | ★★       | ★(★★) | /         | ★★       | ★★★(★) |
-| Body     | 200  |       | ★★          | ★★       | ★★       | ★     | /         | ★★       | ★★★(★) |
-| HP       | 1000 |       |             |          |          |       |           |          |        |
+| Part     | HP   | Bludgeoning | Piercing | Slashing | Fire  | Lightning | Necrotic | Cold   |
+| -------- | ---- | ----------- | -------- | -------- | ----- | --------- | -------- | ------ |
+| Frills L | 200  | ★★★         | ★★       | ★★       | ★(★★) | /         | ★(★★★)   | ★★     |
+| Frills R | 200  | ★★★         | ★★       | ★★       | ★(★★) | /         | ★(★★★)   | ★★     |
+| Tail     | 200  | ★           | ★        | ★★★      | ★     | /         | ★★       | ★★★(★) |
+| Head     | 200  | ★★★         | ★        | ★★       | ★(★★) | /         | ★★       | ★★★(★) |
+| Body     | 200  | ★★          | ★★       | ★★       | ★     | /         | ★★       | ★★★(★) |
+| HP       | 1000 |             |          |          |       |           |          |        |
 All unspecified damage types are: ★★
 
 / = **Invulnerable**

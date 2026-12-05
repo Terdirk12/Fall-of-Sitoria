@@ -19,6 +19,17 @@ Look in AVL book for layout
 
 The Voromirs will invite the players to a banquet where the count will discuss his options with the players, the count will be reluctant to lend out his castle to the rebellion but will offer the party gold in return for dealing with a pest in his basement. 1500 gold.
 
+Afterwards he will ask the players to kill two more pests in nearby mines
+
+
+#### Searching the counts chamber
+
+If do decide to search the counts chambers they will find various items
+a [Bloodmire Phiale](https://5e.tools/items.html#bloodmire%20phiale_griffonssaddlebag2) amongst others.
+
+there is a desk in the room, when investigating it they will find a hidden compartment DC15 investigation check,  in the compartment are various letters from [[Blink]] they are signed *B* reading it will reveal the counts true allegiance and intentions but not that he a vampire. he will talk about *Turning the party to the other side.* 
+
+
 ## The Deal
 
 At a certain point the count will talk in private with each hero and offer them a boon in return for something small: wearing a necklace with a dull red gen that they cant take off.
