@@ -27,3 +27,5 @@ _Medium Undead, Neutral Evil_
 ### Actions:
 **Slam.** _Melee Weapon Attack:_ +3 to hit, reach 5 ft., one target  
 _Hit:_ 4 (1d6 + 1) bludgeoning damage.
+
+![[Zombie.png]]

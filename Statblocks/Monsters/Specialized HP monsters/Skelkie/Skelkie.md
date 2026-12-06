@@ -33,12 +33,12 @@ _Large undead, Unaligned_
 
 | Type                  | CR  |     |
 | --------------------- | --- | --- |
-| [[Minotaur Skeleton]] | 2   |     |
-| [[Ghast]]             | 2   | x   |
+| [[Minotaur Skeleton]] | 2   | x   |
+| [[Ghast]]             | 2   |     |
 | [[Zombie]]            | 1/4 | x   |
-| [[Ghoul]]             | 1   |     |
-| [[Snow Maiden]]       | 1   |     |
-| [[Rime Hunger]]       | 1   |     |
+| [[Ghoul]]             | 1   | x   |
+| [[Snow Maiden]]       | 1   | x   |
+| [[Rime Hunger]]       | 1   | x   |
 | [[Mist Horror]]       | 3   | x   |
 | [[Fext]]              | 6   | x   |
 

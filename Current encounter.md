@@ -22,35 +22,20 @@
 ---
 mistmaker: 0
 
-| Initiative | Unit           | HP1 | HP2 | HP3 | HP4 | HP5  |     |
-| ---------- | -------------- | --- | --- | --- | --- | ---- | --- |
-| 20         | Gek            |     |     |     |     |      |     |
-| 13         | Peter          |     |     |     |     |      |     |
-| 10         | Summons        |     | gh5 | gh5 |     |      |     |
-| 8          | Otto           |     |     |     |     |      |     |
-| 4          | Monster        | 174 | fr- | fa- | b70 | sh58 |     |
-| 1          | Indi guard     |     |     |     |     |      |     |
-| 1          | Berserker      |     |     |     |     |      |     |
-|            | Taylin         |     |     |     |     |      |     |
-|            | Aeronaut       |     |     |     |     |      |     |
-|            | Shieldwarden   |     |     |     |     |      |     |
-|            | Blueguard      |     |     |     |     |      |     |
-|            | Vayne          |     |     |     |     |      |     |
-|            | Ship Targeting |     |     |     |     |      |     |
-|            | Surgeon        |     |     |     |     |      |     |
-|            | Enemy guard    |     |     |     |     |      |     |
-|            | Footman        |     |     |     |     |      |     |
-|            | Tracker        |     |     |     |     |      |     |
-|            | Cannons        |     |     |     |     |      |     |
-|            | Guard barrage  |     |     |     |     |      |     |
-|            | Latchdrake     |     |     |     |     |      |     |
-|            | Sergeant       |     |     |     |     |      |     |
-|            | Man-at-arms    |     |     |     |     |      |     |
-|            | Strain         |     |     |     |     |      |     |
-|            | Bart           |     |     |     |     |      |     |
-|            | Toss           |     |     |     |     |      |     |
-|            | Barrager       |     |     |     |     |      |     |
-|            | Friendly Guard |     |     |     |     |      |     |
+| Initiative | Unit                       | HP1 | HP2 | HP3 | HP4 | HP5 |     |
+| ---------- | -------------------------- | --- | --- | --- | --- | --- | --- |
+| 22         | Deathlock Mastermind       |     |     |     |     |     |     |
+| 19         | Bonepowder ghoul           |     |     |     |     |     |     |
+| 18         | Gek                        |     |     |     |     |     |     |
+| 15         | Peter                      |     |     |     |     |     |     |
+| 13         | Otto                       |     |     |     |     |     |     |
+| 1          | Lair Action: poison miasma |     |     |     |     |     |     |
+|            | rime                       |     |     |     |     |     |     |
+|            | Zombie                     |     |     |     |     |     |     |
+|            | Fext                       |     |     |     |     |     |     |
+|            | Berserker                  |     |     |     |     |     |     |
+|            | Taylin                     |     |     |     |     |     |     |
+
   
 
 | ini | unit      | type   | hp1 | hp2 | hp3 | hp4 |

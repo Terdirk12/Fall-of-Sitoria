@@ -36,9 +36,10 @@ _Hit:_ 13 _(3d6 + 3)_ Necrotic damage.
 
 **Grave Bolt.** _Ranged Spell Attack:_ +6 to hit, range 120ft., one target. _Hit:_ 13 (3d8) Necrotic damage. If the target is Large or smaller, it must succeed on a DC 16 Str saving throw or become restrained as shadowy tendrils wrap around it for 1 minute. A restrained target can use its action to repeat the saving throw, ending the effect on itself on a success.
 
-**Spellcasting.** see below
-___
-### Spellcasting:
-**At Will:** Detect Magic, Disguise Self, Mage Armor, Minor Illusion
-**Once per day each:** Darkness, Dimension Door, Dispel Magic, Fly, Invisibility
+**Spellcasting.** 
+The deathlock casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):
 
+- At will: [detect magic](https://5e.tools/spells.html#detect%20magic_phb), [disguise self](https://5e.tools/spells.html#disguise%20self_phb), [mage armor](https://5e.tools/spells.html#mage%20armor_phb), [minor illusion](https://5e.tools/spells.html#minor%20illusion_phb)
+- 1/day each: [darkness](https://5e.tools/spells.html#darkness_phb), [dimension door](https://5e.tools/spells.html#dimension%20door_phb), [dispel magic](https://5e.tools/spells.html#dispel%20magic_phb), [fly](https://5e.tools/spells.html#fly_phb), [invisibility](https://5e.tools/spells.html#invisibility_phb)
+
+![[Deathlock Mastermind.png]]
